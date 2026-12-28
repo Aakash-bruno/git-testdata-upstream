@@ -1,0 +1,3 @@
+﻿remote: upstream
+branch: develop
+This file identifies the upstream default branch.
